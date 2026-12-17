@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 92" width="360" height="92" role="img" aria-label="PDFLite">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 96" width="640" height="96" role="img" aria-label="A Basic PDF Editor">
   <style>
     .wordmark {
       font-family: "New York", "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
       font-style: italic;
-      font-weight: 600;
+      font-weight: 400;
       font-size: 68px;
-      letter-spacing: -1.5px;
+      letter-spacing: -1px;
       fill: #1f1c1a;
     }
     @media (prefers-color-scheme: dark) {
       .wordmark {
-        fill: #f5f2f6;
+        fill: #f3ede4;
       }
     }
   </style>
-  <text x="50%" y="68" text-anchor="middle" class="wordmark">PDFLite</text>
+  <text x="50%" y="68" text-anchor="middle" class="wordmark">A Basic PDF Editor</text>
 </svg>

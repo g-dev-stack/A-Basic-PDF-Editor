@@ -1,17 +1,26 @@
 <!DOCTYPE html>
+<!--
+  A Basic PDF Editor
+  © 2026 Gokul K L. All rights reserved.
+  Personal, non-commercial use only.
+-->
 <html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <!-- Privacy Content Security Policy: connect-src 'none' blocks all file uploads/telemetry; local files load first, pinned CDN fallback only if local files are absent -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src blob: data:; worker-src 'self' blob: https://cdn.jsdelivr.net; connect-src 'none'; font-src 'self' data:;" />
-  <title>PDFLite</title>
+  <meta name="application-name" content="A Basic PDF Editor" />
+  <meta name="author" content="Gokul K L" />
+  <meta name="copyright" content="© 2026 Gokul K L. All rights reserved. Personal, non-commercial use only." />
+  <meta name="description" content="A Basic PDF Editor — Private, browser-based PDF toolkit to merge, split, crop, stamp, sign, add text, convert images, and scrub standard metadata." />
+  <title>A Basic PDF Editor</title>
 
   <!--
     Local-First Offline Library Loader:
     Tries local files in the same folder first (0ms, zero network),
     and falls back to pinned jsDelivr CDN URLs automatically if not found locally.
-    For 100% air-gapped usage without internet, place these 4 files beside PDFLite.html:
+    For 100% air-gapped usage without internet, place these 4 files beside A-Basic-PDF-Editor.html:
       - pdf-lib.min.js      (pdf-lib v1.17.1)
       - pdf.min.js          (pdfjs-dist v3.11.174 legacy UMD)
       - pdf.worker.min.js   (pdfjs-dist v3.11.174 legacy worker)
@@ -130,6 +139,7 @@
       --radius-ctrl: 10px;
       --radius-pill: 999px;
       --header-h: 66px;
+      --footer-h: 28px;
       --sidebar-w: 356px;
     }
 
@@ -254,7 +264,7 @@
     .brand-title {
       font-family: var(--font-script);
       font-style: italic;
-      font-size: 27px;
+      font-size: 20px;
       font-weight: 600;
       letter-spacing: -0.025em;
       line-height: 1;
@@ -425,9 +435,9 @@
       position: relative;
       z-index: 2;
       display: flex;
-      height: calc(100vh - var(--header-h));
+      height: calc(100vh - var(--header-h) - var(--footer-h));
       width: 100%;
-      padding: 4px 20px 18px;
+      padding: 4px 20px 8px;
       gap: 16px;
       overflow: hidden;
     }
@@ -1382,6 +1392,27 @@
       padding-top: 2px;
     }
 
+    /* ============================================================
+       COPYRIGHT FOOTER
+       ============================================================ */
+    .site-footer {
+      position: relative;
+      z-index: 20;
+      height: var(--footer-h);
+      min-height: var(--footer-h);
+      padding: 0 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--text-subtle);
+      text-align: center;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
     @media (max-width: 1420px) {
       .privacy-badge { display: none; }
     }
@@ -1406,6 +1437,11 @@
         height: auto;
       }
       .meta-summary-grid { grid-template-columns: 1fr; }
+      .site-footer {
+        height: auto;
+        padding: 12px 16px 18px;
+        white-space: normal;
+      }
     }
   </style>
 </head>
@@ -1420,7 +1456,7 @@
   <header class="top-bar">
     <div class="header-left">
       <div class="brand">
-        <span class="brand-title">PDFLite</span>
+        <span class="brand-title">A Basic PDF Editor</span>
       </div>
 
       <button class="po-btn po-btn-sm" id="btn-offline-setup" title="Offline Air-Gapped Setup &amp; Verification">
@@ -1530,6 +1566,10 @@
     <aside class="inspector-sidebar" id="inspector-sidebar"></aside>
   </div>
 
+  <footer class="site-footer">
+    &copy; 2026 Gokul K L. All rights reserved. Personal, non-commercial use only.
+  </footer>
+
   <input type="file" id="hidden-file-input" style="display:none;" />
   <input type="file" id="hidden-sig-input" accept="image/png,image/jpeg,image/webp" style="display:none;" />
 
@@ -1539,7 +1579,7 @@
   <div class="modal-backdrop" id="modal-offline">
     <div class="po-dialog" role="dialog" aria-modal="true" aria-labelledby="offline-dialog-title">
       <div class="po-dialog-header">
-        <span id="offline-dialog-title">PDFLite — Offline Setup</span>
+        <span id="offline-dialog-title">A Basic PDF Editor — Offline Setup</span>
         <button class="po-btn po-btn-icon" id="btn-close-offline" aria-label="Close">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
         </button>
@@ -1550,7 +1590,7 @@
           Your PDFs never leave local RAM. Zero cookies, zero localStorage, and zero telemetry. Local library files load first; if absent, pinned jsDelivr CDN scripts are used automatically.
         </div>
         <p style="margin:0;">
-          For <strong>100% air-gapped offline usage</strong> with zero internet, place these <strong>4 files</strong> in the same folder as <code>PDFLite.html</code>:
+          For <strong>100% air-gapped offline usage</strong> with zero internet, place these <strong>4 files</strong> in the same folder as <code>A-Basic-PDF-Editor.html</code>:
         </p>
         <div class="file-list-box" id="offline-file-list">
           <div class="file-list-row">
@@ -1601,7 +1641,7 @@
       </div>
       <div class="po-dialog-body">
         <p style="margin:0;">
-          Your selection exceeds PDFLite&rsquo;s conservative recommended limits for smooth browser-RAM performance:
+          Your selection exceeds A Basic PDF Editor&rsquo;s conservative recommended limits for smooth browser-RAM performance:
         </p>
         <ul class="warn-dialog-list" id="size-warn-list"></ul>
         <p style="margin:0; font-size:12px;">
