@@ -1,8 +1,8 @@
 <div align="center">
-<!-- Warm Minimalist Header matching PDFLite UI -->
+<!-- Warm Minimalist Header matching A Basic PDF Editor UI -->
 <br>
 <h1>
-  <img src="./assets/logo-header.svg" alt="PDFLite" height="68">
+  <img src="./assets/logo-header.svg" alt="A Basic PDF Editor" height="68">
 </h1>
 <p>
   <strong>Private, browser-based PDF toolkit to merge, split, crop, stamp, sign, add text, convert images, and scrub standard metadata—no uploads, no accounts, no paywalls, and no ads.</strong>
@@ -14,9 +14,9 @@
   <img src="https://img.shields.io/badge/HTML_App-No_Install-eceae4?style=for-the-badge&labelColor=f5f4f0&color=4a4843" alt="HTML App No Install">
 </p>
 <br>
-<!-- Primary Action Button matching PDFLite's crimson accent CTA -->
-<a href="./PDFLite.html">
-  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_PDFLite-f03737?style=for-the-badge&logoColor=white" alt="Download PDFLite" height="42">
+<!-- Primary Action Button matching A Basic PDF Editor's crimson accent CTA -->
+<a href="./A_Basic_PDF_Editor">
+  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_PDFLite-f03737?style=for-the-badge&logoColor=white" alt="Download A Basic PDF Editor" height="42">
 </a>
 <p>
   <sub><em>(If clicking opens the code view on GitHub, click the <strong>Download raw file</strong> button on the right side to save it.)</em></sub>
@@ -31,7 +31,7 @@
 ### 1. Merge &amp; Organize PDFs
 
 <p align="center">
-  <img src="./assets/image_1.png" alt="PDFLite Merge and Organize Interface" width="100%">
+  <img src="./assets/image_1.png" alt="A Basic PDF Editor Merge and Organize Interface" width="100%">
 </p>
 
 * **Combine PDFs &amp; Images:** Drop multiple `.pdf`, `.jpg`, `.png`, or `.webp` files into one visual grid. Drag and drop cards—or use the `←` / `→` arrow buttons (handy on touchscreens)—to reorder pages.
@@ -43,7 +43,7 @@
 ### 2. Visual Vector Cropper
 
 <p align="center">
-  <img src="./assets/image_2.png" alt="PDFLite Visual Vector Cropper Interface" width="100%">
+  <img src="./assets/image_2.png" alt="A Basic PDF Editor Visual Vector Cropper Interface" width="100%">
 </p>
 
 * **Interactive 8-Handle Crop Box:** Drag any edge or corner directly on the page preview to trim margins, headers, or footers.
@@ -55,7 +55,7 @@
 ### 3. Watermark &amp; Page Numbers (Stamp)
 
 <p align="center">
-  <img src="./assets/image_3.png" alt="PDFLite Stamp Watermark and Page Numbers Interface" width="100%">
+  <img src="./assets/image_3.png" alt="A Basic PDF Editor Stamp Watermark and Page Numbers Interface" width="100%">
 </p>
 
 * **Vector Watermarks:** Add centered or tiled-grid text watermarks with live canvas preview—customize text, font size (`14–110pt`), opacity (`5–90%`), rotation angle (`-90°` to `90°`), color, and page scope (All, Odd, Even, First Only, Skip First).
@@ -67,15 +67,15 @@
 
 There is nothing to install and no sign-up required. Every PDF is processed inside your web browser using your own computer's RAM.
 
-1. **Download `PDFLite.html`** using the button above.
+1. **Download `A_Basic_PDF_Editor.html`** using the button above.
 2. **Double-click the file** to open it in Chrome, Edge, Safari, or Firefox.
-3. **Optional — 100% Air-Gapped / Offline Use:** `PDFLite.html` loads local library files first, and falls back to pinned **jsDelivr** CDN scripts (`pdf-lib`, `PDF.js`, `JSZip`) automatically when internet is available and local copies aren't present. Your PDF files are **never** uploaded anywhere (`connect-src 'none'`). To run with zero internet and zero CDN requests, place these 4 files in the same folder as `PDFLite.html`:
+3. **Optional — 100% Air-Gapped / Offline Use:** `A_Basic_PDF_Editor.html` loads local library files first, and falls back to pinned **jsDelivr** CDN scripts (`pdf-lib`, `PDF.js`, `JSZip`) automatically when internet is available and local copies aren't present. Your PDF files are **never** uploaded anywhere (`connect-src 'none'`). To run with zero internet and zero CDN requests, place these 4 files in the same folder as `A_Basic_PDF_Editor.html`:
    * `pdf-lib.min.js` (`pdf-lib@1.17.1`)
    * `pdf.min.js` (`pdfjs-dist@3.11.174` legacy UMD build)
    * `pdf.worker.min.js` (`pdfjs-dist@3.11.174` legacy worker)
    * `jszip.min.js` (`jszip@3.10.2`)
 
-> **Recommended Soft Limits:** For smooth browser-RAM performance, PDFLite suggests up to **50 MB per file**, **10 files per batch**, and **100 MB total**. You can still proceed beyond these limits—a clear warning prompt lets you confirm before loading.
+> **Recommended Soft Limits:** For smooth browser-RAM performance, A Basci PDF Editor suggests up to **50 MB per file**, **10 files per batch**, and **100 MB total**. You can still proceed beyond these limits—a clear warning prompt lets you confirm before loading.
 
 ---
 
@@ -124,11 +124,11 @@ There is nothing to install and no sign-up required. Every PDF is processed insi
 
 ---
 
-## Limitations (What PDFLite Does Not Do)
+## Limitations (What A Basic PDF Editor Does Not Do)
 
-To keep expectations clear and honest, here is what PDFLite **does not** include right now:
+To keep expectations clear and honest, here is what A Basic PDF Editor **does not** include right now:
 
-* **Not 100% offline as a single HTML file alone:** Without the 4 local `.js` files beside `PDFLite.html`, the browser needs internet once to fetch them from jsDelivr CDN (though your PDFs are never uploaded).
+* **Not 100% offline as a single HTML file alone:** Without the 4 local `.js` files beside `A_Basic_PDF_Editor.html`, the browser needs internet once to fetch them from jsDelivr CDN (though your PDFs are never uploaded).
 * **No PDF Redaction:** There is no redaction tool or black-box overlay feature. Safe redaction requires rasterizing affected pages so underlying text cannot be recovered.
 * **No PDF Compression:** Shrinking/recompressing PDF file sizes is not included.
 * **No Password Protect or Unlock:** Encrypted/password-protected PDFs cannot be opened, decrypted, or locked.
@@ -141,7 +141,7 @@ To keep expectations clear and honest, here is what PDFLite **does not** include
 
 ## Third-Party Libraries
 
-PDFLite relies on three open-source JavaScript libraries (all processing runs client-side in your browser):
+A Basic PDF Editor relies on three open-source JavaScript libraries (all processing runs client-side in your browser):
 
 * **pdf-lib** (`1.17.1`) — MIT License
 * **PDF.js** (`pdfjs-dist@3.11.174`) — Apache License 2.0
@@ -153,7 +153,7 @@ PDFLite relies on three open-source JavaScript libraries (all processing runs cl
 
 **Copyright © 2026 Gokul K L. All Rights Reserved.**
 
-PDFLite is **free for personal, non-commercial use**. Commercial use, selling, rebranding, or re-launching it under another name or website is not permitted without written permission. See the [LICENSE](./LICENSE) file for full details.
+A Basic PDF Editor is **free for personal, non-commercial use**. Commercial use, selling, rebranding, or re-launching it under another name or website is not permitted without written permission. See the [LICENSE](./LICENSE) file for full details.
 
 <div align="center">
   <br>
