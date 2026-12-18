@@ -1,5 +1,5 @@
 <div align="center">
-<!-- Warm Minimalist Header matching A Basic PDF Editor UI -->
+<!-- Google Material 3 Header matching A Basic PDF Editor UI -->
 <br>
 <h1>
   <img src="./assets/logo-header.svg" alt="A Basic PDF Editor" height="68">
@@ -7,16 +7,16 @@
 <p>
   <strong>Private, browser-based PDF toolkit to merge, split, crop, stamp, sign, add text, convert images, and scrub standard metadata—no uploads, no accounts, no paywalls, and no ads.</strong>
 </p>
-<!-- Status Badges matching the app's pill aesthetic -->
+<!-- Material 3 Pill Status Badges -->
 <p>
-  <img src="https://img.shields.io/badge/Local_Processing-No_Uploads-d9e8dc?style=for-the-badge&labelColor=e8f2ea&color=2d5a3c" alt="Local Processing No Uploads">
-  <img src="https://img.shields.io/badge/Zero_Telemetry-RAM_Only-dce5ef?style=for-the-badge&labelColor=edf2f7&color=3f5b78" alt="Zero Telemetry RAM Only">
-  <img src="https://img.shields.io/badge/HTML_App-No_Install-eceae4?style=for-the-badge&labelColor=f5f4f0&color=4a4843" alt="HTML App No Install">
+  <img src="./assets/badge-local.svg" alt="Local Processing: No Uploads" height="32">
+  <img src="./assets/badge-telemetry.svg" alt="Zero Telemetry: RAM Only" height="32">
+  <img src="./assets/badge-offline.svg" alt="HTML App: No Install" height="32">
 </p>
 <br>
-<!-- Primary Action Button matching A Basic PDF Editor's crimson accent CTA -->
+<!-- Primary Action Button (Material 3 Pill) -->
 <a href="./A_Basic_PDF_Editor">
-  <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Download_PDFLite-f03737?style=for-the-badge&logoColor=white" alt="Download A Basic PDF Editor" height="42">
+  <img src="./assets/btn-download.svg" alt="Download A Basic PDF Editor" height="44">
 </a>
 <p>
   <sub><em>(If clicking opens the code view on GitHub, click the <strong>Download raw file</strong> button on the right side to save it.)</em></sub>
@@ -75,7 +75,7 @@ There is nothing to install and no sign-up required. Every PDF is processed insi
    * `pdf.worker.min.js` (`pdfjs-dist@3.11.174` legacy worker)
    * `jszip.min.js` (`jszip@3.10.2`)
 
-> **Recommended Soft Limits:** For smooth browser-RAM performance, A Basci PDF Editor suggests up to **50 MB per file**, **10 files per batch**, and **100 MB total**. You can still proceed beyond these limits—a clear warning prompt lets you confirm before loading.
+> **Recommended Soft Limits:** For smooth browser-RAM performance, A Basic PDF Editor suggests up to **50 MB per file**, **10 files per batch**, and **100 MB total**. You can still proceed beyond these limits—a clear warning prompt lets you confirm before loading.
 
 ---
 
@@ -105,7 +105,7 @@ There is nothing to install and no sign-up required. Every PDF is processed insi
 </table>
 
 * **Keyboard Shortcuts:** `Ctrl+Z` / `Ctrl+Shift+Z` (undo/redo in Merge), `←` / `→` (step pages in Crop, Stamp, Sign &amp; Text), `Esc` (close modals).
-* **Light &amp; Dark Themes:** Warm daylight palette and obsidian dark mode.
+* **Light &amp; Dark Themes:** Clean Material 3 light and dark tonal themes.
 
 ---
 
